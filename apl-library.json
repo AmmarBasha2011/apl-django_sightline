@@ -1,0 +1,20 @@
+{
+  "name": "django_sightline",
+  "package": "django-sightline",
+  "version": "1.0.0",
+  "title": "مكتبة django_sightline — مكتبة sightline للغة APL للغة APL",
+  "description": "مكتبة sightline للغة APL. كلمات عربية للغة APL تلف حزمة sightline.",
+  "entry": "django_sightline_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "django-sightline"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "django_sightline"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-django_sightline"
+}
